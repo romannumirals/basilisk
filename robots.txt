@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Sitemap: https://romannumirals.github.io/basilisk/sitemap.xml
+Sitemap: https://romannumirals.github.io/basilisk/news-sitemap.xml
